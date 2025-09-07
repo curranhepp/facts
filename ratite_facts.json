@@ -1,102 +1,82 @@
 {
   "ratite_facts": [
     {
-      "id": 1,
       "bird": "Ostrich",
       "fact": "The Ostrich has the largest eye of any land animal, measuring almost 5 cm (2 inches) across. It's actually larger than its brain."
     },
     {
-      "id": 2,
       "bird": "Cassowary",
       "fact": "Often labeled the 'world's most dangerous bird,' the Cassowary has a dagger-like claw on its middle toe that can reach 12 cm (5 inches) in length and can be used to slice open predators."
     },
     {
-      "id": 3,
       "bird": "Emu",
       "fact": "The male Emu is solely responsible for incubating the eggs. After the female lays the large, dark-green eggs, she leaves, and the male sits on them for about 8 weeks without eating or drinking."
     },
     {
-      "id": 4,
       "bird": "Ostrich",
       "fact": "Ostriches are the fastest birds on land, capable of running in short bursts up to 70 km/h (45 mph)."
     },
     {
-      "id": 5,
       "bird": "Cassowary",
       "fact": "The casque, a helmet-like structure on top of a Cassowary's head, is made of a spongy, keratin-covered material. Its exact purpose is unknown, but theories suggest it's for protection, sound reception, or as a tool to push through underbrush."
     },
     {
-      "id": 6,
       "bird": "Emu",
       "fact": "Emus have two sets of eyelids: one for blinking and a transparent inner one that acts like a goggle to protect their eyes from dust and dirt in their native Australian environment."
     },
     {
-      "id": 7,
       "bird": "Ostrich",
       "fact": "Contrary to the popular myth, Ostriches do not bury their heads in the sand. When threatened, they may lie down and press their long necks to the ground to be less visible."
     },
     {
-      "id": 8,
       "bird": "Emu",
       "fact": "Emus are surprisingly excellent swimmers and will readily cross rivers and lakes when foraging or migrating."
     },
     {
-      "id": 9,
       "bird": "Cassowary",
       "fact": "They play a vital role in their rainforest ecosystem as a 'keystone species' by dispersing seeds from the fruits they eat. Some seeds will not germinate unless they have passed through a Cassowary's digestive system."
     },
     {
-      "id": 10,
       "bird": "Ostrich",
       "fact": "An Ostrich's kick is powerful enough to be lethal to a human or even a large predator like a lion."
     },
     {
-      "id": 11,
       "bird": "Emu",
       "fact": "The feathers of an Emu are double-shafted, meaning two feathers grow from a single follicle. This gives them a unique, shaggy appearance."
     },
     {
-      "id": 12,
       "bird": "Cassowary",
       "fact": "They communicate using a very low-frequency 'boom' sound that is on the edge of human hearing. This sound can travel long distances through the dense rainforest."
     },
     {
-      "id": 13,
       "bird": "Ostrich",
       "fact": "An Ostrich egg is the largest in the world, weighing up to 1.4 kg (3 lbs) and is equivalent to about 24 chicken eggs."
     },
     {
-      "id": 14,
       "bird": "Cassowary",
       "fact": "They can jump nearly 2 meters (7 feet) straight up into the air."
     },
     {
-      "id": 15,
       "bird": "Emu",
       "fact": "In 1932, the Australian military waged the 'Great Emu War,' an unsuccessful attempt to cull the Emu population with machine guns. The Emus largely evaded the soldiers, leading to a humorous military defeat."
     },
     {
-      "id": 16,
       "bird": "Ostrich",
       "fact": "They are the only birds that have just two toes on each foot. Other birds have three or four."
     },
     {
-      "id": 17,
       "bird": "General",
       "fact": "All three birds—Emus, Ostriches, and Cassowaries—are ratites, a group of large, flightless birds characterized by a flat breastbone (sternum) lacking a keel."
     },
     {
-      "id": 18,
       "bird": "Cassowary",
       "fact": "The female Cassowary is typically larger, more brightly colored, and more dominant than the male."
     },
     {
-      "id": 19,
       "bird": "Emu",
       "fact": "An Emu's leg muscles are incredibly strong, allowing them to run at speeds of up to 50 km/h (31 mph) and defend themselves by kicking."
     },
     {
-      "id": 20,
       "bird": "Ostrich",
       "fact": "To aid in digestion of tough plant matter, Ostriches will swallow sand and pebbles, which help grind up food in their gizzard."
     }
